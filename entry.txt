@@ -1,0 +1,2 @@
+Formula: [Name] — [trigger]? [Peer] cut [metric] [before]→[after]; want [asset]?
+Example: Maya — hiring 4 SDRs? Ramp cut ramp time 6→3 weeks; want their checklist?
